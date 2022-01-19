@@ -2,4 +2,4 @@
 
 E-mail: advait.sridhar@mail.utoronto.ca
 
-# Course Journal
+## Course Journal
