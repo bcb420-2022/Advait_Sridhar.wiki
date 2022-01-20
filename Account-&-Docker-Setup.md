@@ -1,5 +1,5 @@
 ## Table of Contents: 
-1. [Objective](## Objective)
+1. [[Objective|## Objective]]
 2. Procedure
 3. Results
 4. Conclusion
