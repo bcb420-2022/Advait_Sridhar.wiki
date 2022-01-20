@@ -1,10 +1,3 @@
-## Table of Contents: 
-1. [Objective](#-Objective)
-2. [Procedure](##-Procedure)
-3. Results
-4. Conclusion
-5. Outlook
-6. References
 
 ## Objective
 Access repo for BCB420, create wiki and course journal, and download docker image
