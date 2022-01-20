@@ -1,6 +1,10 @@
+Advait Sridhar's BCB420 Course Journal
+
 4th year Fundamental Genetics and its Applications major, Immunology minor, and Biology minor
 
 E-mail: advait.sridhar@mail.utoronto.ca
+
+Objective: To learn about Computational Systems Biology and develop skills needed to analyze and interpret -omics datasets.
 
 ## Course Journal
 
