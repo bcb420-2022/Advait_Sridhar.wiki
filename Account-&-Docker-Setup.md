@@ -1,4 +1,3 @@
-
 ## Objective
 Access repo for BCB420, create wiki and course journal, and download docker image
 
