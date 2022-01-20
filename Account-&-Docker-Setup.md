@@ -1,6 +1,6 @@
 ## Table of Contents: 
 1. [Objective](#-Objective)
-2. Procedure
+2. [Procedure](#-Procedure)
 3. Results
 4. Conclusion
 5. Outlook
