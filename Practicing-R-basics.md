@@ -1,22 +1,27 @@
 ## Objective
 
--one line summary of objective
+Practice functions in R that are required for the R basics quiz
 
-Estimated time: 
+Estimated time: 3 hours
 
-Actual time: 
+Actual time: 4 hours
 
-Date started: 
+Date started: January 23rd, 2022
 
-Date completed: 
+Date completed: January 24th, 2022
 
 ## Procedure
 
--step-by-step list of how objective was completed
+1. Read chapters 6-12 in the R basics page and take basic notes
+2. Practice writing using R syntax
+3. Write functions seen on the mock quiz such as strsplit, grep/grepl, lapply/sapply, sub/gsub
+4. Go through mock quiz again and try to fix errors
 
 ## Results
 
--point-form summary of results of procedure
+* I took notes on basic R commands I've learnt before to refresh my memory
+* I used R commands through a project loaded in Git for the first time
+* I wrote multiple functions using strsplit, lapply, sapply, grep, grepl, sub, and gsub
 
 ## Conclusion
 
