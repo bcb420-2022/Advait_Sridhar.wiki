@@ -12,6 +12,6 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 
 [Practicing R basics](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Practicing-R-basics)
 
-[Finding a Dataset]
+[Finding a Dataset](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Finding-a-Dataset)
 
 [Assignment 1]
