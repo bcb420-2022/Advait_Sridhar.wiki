@@ -9,4 +9,9 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 ## Course Journal
 
 [Account & Docker Setup](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Account-&-Docker-Setup)
+
 [Practicing R basics](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Practicing-R-basics)
+
+[Finding a Dataset]
+
+[Assignment 1]
