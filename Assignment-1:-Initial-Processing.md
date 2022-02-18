@@ -100,6 +100,8 @@ I used Bioconductor in R to analyze expression data in an experiment listed on G
 
 This was my first time analyzing RNASeq data, and I learnt a lot of methods that can be used to determine how the data is distributed, ways to remove duplicates and outliers, and querying databases to find relevant information like gene symbols. I do not have a lot of experience with this level of statistical computing, so it is important for me to understand the biological and mathematical reasoning behind each plot that is created. Additionally, I should choose my database while keeping in mind the goals of the assignment, as I ran into issues during pre-processing like figuring out sample groups and their treatments (which I had to manually insert after finding them on the GEO website). It is also important to read the original paper and completely understand the experimental design before playing with the data, which I had to do multiple times.
 
+Note: This journal entry was updated on February 18, 2022 to fill missing information. In future entries, I plan to take all notes while performing the tasks instead of writing in hindsight.
+
 ## References
 
 Barrett T, Wilhite SE, Ledoux P, Evangelista C, Kim IF, Tomashevsky M, Marshall KA, Phillippy KH, Sherman PM, Holko M, Yefanov A, Lee H, Zhang N, Robertson CL, Serova N, Davis S, Soboleva A. NCBI GEO: archive for functional genomics data sets--update. Nucleic Acids Res. 2013 Jan;41(Database issue):D991-5.
