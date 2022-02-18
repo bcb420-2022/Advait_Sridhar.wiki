@@ -39,4 +39,8 @@ Note: This journal entry was updated on February 17, 2022 to fill missing inform
 
 ## References
 
-The data discussed in this publication have been deposited in NCBI's Gene Expression Omnibus (Edgar et al., 2002) and are accessible through GEO Series accession number GSE173940 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173940).
+Steipe, B. _BCB420 - Computational System Biology_. R - Basics. Retrieved January 24, 2022, from https://bcb420-2021.github.io/R_basics/
+
+Steipe, B. _BCB420 - Computational System Biology_. Bioinfo - Basics. Retrieved January 24, 2022, from https://bcb420-2021.github.io/Bioinfo_Basics/
+
+Peng, R. D. _R Programming for Data Science_. Chapter 17 - Regular Expressions. Retrieved February 17, 2022, from https://bookdown.org/rdpeng/rprogdatascience/regular-expressions.html?fbclid=IwAR24UhbXYxjVSKcZvMrRHhRFT37cCA2iVQrPr-UKssX0DOafLcCZwRci2nk
