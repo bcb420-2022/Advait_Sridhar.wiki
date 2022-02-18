@@ -30,6 +30,8 @@ I used the NCBI GEO Datasets page and submitted a query for bulk RNASeq data rel
 
 I opted to look for my dataset through the GEO website instead of using the GEOmetadb Bioconductor package since I found it easier to operate. I was torn between this dataset and one on an epigenomic study of patients with Alzheimer's but settled on the protein aggregation study. In the future, I will begin exploring datasets earlier in order to make a clearer decision on which one to choose.
 
+Note: This journal entry was updated on February 17, 2022 to fill missing information. In future entries, I plan to take notes while performing the tasks instead of writing in hindsight.
+
 ## References
 
 Barrett T, Wilhite SE, Ledoux P, Evangelista C, Kim IF, Tomashevsky M, Marshall KA, Phillippy KH, Sherman PM, Holko M, Yefanov A, Lee H, Zhang N, Robertson CL, Serova N, Davis S, Soboleva A. NCBI GEO: archive for functional genomics data sets--update. Nucleic Acids Res. 2013 Jan;41(Database issue):D991-5.
