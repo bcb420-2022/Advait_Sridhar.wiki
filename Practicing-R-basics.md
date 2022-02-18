@@ -35,7 +35,7 @@ Through studying for the R basics quiz, I was able to get a better hold of the l
 
 I feel more prepared for the actual R basics quiz than I was for the mock quiz. My understanding of functions in R has improved and so has my ability to use them in various situations. I also have a better understanding of bioinformatics databases and file types, but should have begun preparing earlier so I could go through the entire set of notes before the quiz. 
 
-Note: This journal entry was updated on February 17, 2022 to fill missing information. In future entries, I plan to take notes while performing the tasks instead of writing in hindsight. 
+Note: This journal entry was updated on February 18, 2022 to fill missing information. In future entries, I plan to take all notes while performing the tasks instead of writing in hindsight. 
 
 ## References
 
