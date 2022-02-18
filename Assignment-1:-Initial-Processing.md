@@ -90,7 +90,7 @@ Date completed: February 17, 2022
 
 ## Results
 
-The final result was a filtered, cleaned, and normalized dataset displaying HUGO gene symbols and their relative counts in each sample. This was arrived at through the use of numerous packages included in base r and Bioconductor, along with multiple plots and graphs to assess the quality of the data at hand. The final notebook can be found [here](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.Rmd).
+The final result was a filtered, cleaned, and normalized dataset displaying HUGO gene symbols and their relative counts in each sample. This was arrived at through the use of numerous packages included in base R and Bioconductor, along with multiple plots and graphs to assess the quality of the data at hand. The final notebook can be found [here](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.Rmd).
 
 ## Conclusion
 
