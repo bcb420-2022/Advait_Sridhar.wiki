@@ -1,1 +1,0 @@
-Journal entries for Assignment 1
