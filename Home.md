@@ -15,3 +15,5 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 [Finding a Dataset](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Finding-a-Dataset)
 
 [Assignment 1: Initial Processing](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Assignment-1:-Initial-Processing)
+
+[Assignment 1 Notebook](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.Rmd)
