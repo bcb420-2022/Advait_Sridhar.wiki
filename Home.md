@@ -8,7 +8,7 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 
 ## Course Journal
 
-# Entries
+### Entries
 
 [Account & Docker Setup](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Account-&-Docker-Setup)
 
@@ -18,6 +18,6 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 
 [Assignment 1: Initial Processing](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Assignment-1:-Initial-Processing)
 
-# Assignments
+### Assignments
 
 [Assignment 1 Notebook](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.Rmd)
