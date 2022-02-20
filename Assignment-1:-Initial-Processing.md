@@ -16,7 +16,7 @@ Date completed: February 17, 2022
 
 2. Downloaded data using 
 
-`getGEOSuppFiles('GSE)`
+`getGEOSuppFiles('GSE')`
 
 3. Read data to atm_exp variable using 
 
