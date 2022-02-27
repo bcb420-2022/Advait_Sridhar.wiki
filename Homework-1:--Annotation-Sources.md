@@ -4,11 +4,11 @@ Find an annotation data set for human genes
 
 Estimated time: 1 hour 30 minutes
 
-Actual time:
+Actual time: 2 hours
 
 Date started: Sunday, February 27, 2022
 
-Date completed: 
+Date completed: Sunday, February 27, 2022
 
 ## Procedure
 
