@@ -18,7 +18,7 @@ Date completed: Tuesday, March 22, 2022
 
 ## Procedure
 
-1. Download mesenchymal vs immuno rank file from [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk github]
+1. Download mesenchymal vs immuno rank file from [github](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)
 
 2. Download bader lab gene set using code provided in class
 
@@ -41,7 +41,7 @@ Date completed: Tuesday, March 22, 2022
 
 `download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)`
 
-3. Download GSEA from [https://www.gsea-msigdb.org/gsea/downloads.jsp Broad Institute] 
+3. Download GSEA from [Broad Institute](https://www.gsea-msigdb.org/gsea/downloads.jsp) 
 
 4. Place bader lab file in gene sets database field and mesenchymal vs immuno rank file in the ranked list field
 
