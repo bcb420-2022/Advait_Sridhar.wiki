@@ -1,6 +1,6 @@
 ## Objective
 
-Given a ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes, perform a GSEA preranked analysis using the following parameters:
+Perform a GSEA preranked analysis given a ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes using the following parameters:
 
 1. mesenchymal vs immuno rank file for ranked file
 2. genesets from the baderlab geneset collection from March 1, 2021 containing GO biological process, no IEA and pathways for gene set database
