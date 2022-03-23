@@ -31,3 +31,5 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 [Homework 1: Annotation Sources](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-1:--Annotation-Sources)
 
 [Homework 2: G:Profiler](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-2:--G:Profiler)
+
+[Homework 3: GSEA](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-3:-GSEA)
