@@ -22,24 +22,24 @@ Date completed: Tuesday, March 22, 2022
 
 2. Download bader lab gene set using code provided in class
 
-`gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+`gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"`
 
-filenames = getURL(gmt_url)
+`filenames = getURL(gmt_url)`
 
-tc = textConnection(filenames)
+`tc = textConnection(filenames)`
 
-contents = readLines(tc)
+`contents = readLines(tc)`
 
-close(tc)
+`close(tc)`
 
-rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
-    perl = TRUE)
+`rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
+    perl = TRUE)`
 
-gmt_file = unlist(regmatches(contents, rx))
+`gmt_file = unlist(regmatches(contents, rx))`
 
-dest_gmt_file <- file.path(getwd(), gmt_file)
+`dest_gmt_file <- file.path(getwd(), gmt_file)`
 
-download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)`
+`download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)`
 
 3. Download GSEA from [https://www.gsea-msigdb.org/gsea/downloads.jsp Broad Institute] 
 
