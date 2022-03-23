@@ -10,7 +10,7 @@ Perform a GSEA preranked analysis given a ranked list comparing mesenchymal and 
 
 Estimated time: 1 hour
 
-Actual time: 2 hours
+Actual time: 1 hour
 
 Date started: Tuesday, March 22, 2022
 
