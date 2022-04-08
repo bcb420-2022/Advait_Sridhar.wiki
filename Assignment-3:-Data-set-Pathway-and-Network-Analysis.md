@@ -17,18 +17,27 @@ Date completed: April 7, 2022
 2. Downloading Bader lab pathways file (Isserlin, 2022)
 
 `bader_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"`
+
 `filename = getURL(bader_url)`
+
 `tc = textConnection(filename)`
+
 `contents = readLines(tc)`
+
 `close(tc)`
 
 #Searching for file that only includes pathways
+
 `rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
     perl = TRUE)`
+
 `bader_file = unlist(regmatches(contents, rx))`
+
+
 `dest_file <- file.path("A3_data", bader_file)`
 
 #Downloading file to working directory
+
 `download.file(paste(bader_url, bader_file, sep = ""), destfile = dest_file)`
 
 3. Download GSEA from [Broad Institute](http://www.gsea-msigdb.org/gsea/downloads.jsp) (Subramanian et al, 2005)
