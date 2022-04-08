@@ -100,6 +100,8 @@ Kucera, M., Isserlin, R., Arkhangorodsky, A., &amp; Bader, G. D. (2016). AutoAnn
 
 Merico, D., Isserlin, R., Stueker, O., Emili, A., &amp; Bader, G. D. (2010). Enrichment map: A network-based method for gene-set enrichment visualization and interpretation. PLoS ONE, 5(11). https://doi.org/10.1371/journal.pone.0013984 
 
+Nakaya, T. (2022). A specific gene-splicing alteration in the SNRNP70 gene as a hallmark of an ALS subtype. Gene, 818, 146203. https://doi.org/10.1016/j.gene.2022.146203 
+
 Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., Wadi, L., Meyer, M., Wong, J., Xu, C., Merico, D., &amp; Bader, G. D. (2019). Pathway enrichment analysis and visualization of OMICS data using G:Profiler, GSEA, Cytoscape and EnrichmentMap. Nature Protocols, 14(2), 482–517. https://doi.org/10.1038/s41596-018-0103-9 
 
 Shannon, P., Markiel, A., Ozier, O., Baliga, N. S., Wang, J. T., Ramage, D., Amin, N., Schwikowski, B., &amp; Ideker, T. (2003). Cytoscape: A software environment for integrated models of Biomolecular Interaction Networks. Genome Research, 13(11), 2498–2504. https://doi.org/10.1101/gr.1239303 
