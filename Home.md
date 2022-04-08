@@ -26,6 +26,8 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 
 [Assignment 2 Notebook](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/A2_AdvaitSridhar.Rmd)
 
+[Assignment 3 Notebook](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/A3_AdvaitSridhar.Rmd)
+
 ### Homework
 
 [Homework 1: Annotation Sources](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Homework-1:--Annotation-Sources)
