@@ -20,6 +20,8 @@ Objective: To learn about Computational Systems Biology and develop skills neede
 
 [Assignment 2: Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Assignment-2:-Differential-Gene-expression-and-Preliminary-ORA)
 
+[Assignment 3: Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2022/Advait_Sridhar/wiki/Assignment-2:-Differential-Gene-expression-and-Preliminary-ORA)
+
 ### Assignments
 
 [Assignment 1 Notebook](https://github.com/bcb420-2022/Advait_Sridhar/blob/main/Assignment_1_Advait.Rmd)
